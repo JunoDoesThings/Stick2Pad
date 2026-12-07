@@ -1,0 +1,6 @@
+{
+	"driver_stick2pad": {
+		"enable": true,
+		"loadPriority": 100
+	}
+}

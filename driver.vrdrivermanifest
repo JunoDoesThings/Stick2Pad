@@ -1,0 +1,7 @@
+{
+	"alwaysActivate": true,
+	"name": "stick2pad",
+	"directory": "",
+	"resourceOnly": false,
+	"hmd_presence": []
+}
