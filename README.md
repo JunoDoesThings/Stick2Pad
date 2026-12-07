@@ -7,7 +7,7 @@ see thumbstick movement; press the trackpad hard and they see a thumbstick click
 hand gets it, how sensitive it is, and whether the real thumbstick keeps working. Settings apply
 instantly, from your desktop or from inside VR.
 
-It does not touch the headset camera, so passthrough / Room View keeps working.
+
 
 > [!NOTE]
 > **AI disclaimer:** Stick2Pad was written with the help of an AI coding assistant (Claude, by Anthropic):
